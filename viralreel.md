@@ -80,4 +80,4 @@ Every day at 8 AM, research the latest trending AI and technology topics relevan
 
 If this workflow saved you hours of editing:
 - ⭐ **Star this GitHub repo** so you can find it anytime!
-- 👍 **Like & Subscribe** to **[SVSG Tech](PASTE_YOUR_CHANNEL_LINK_HERE)** on YouTube for more AI agents, coding workflows, and automation tutorials.
+- 👍 **Like & Subscribe** to **[SVSG Tech](https://www.youtube.com/@svsgai)** on YouTube for more AI agents, coding workflows, and automation tutorials.
