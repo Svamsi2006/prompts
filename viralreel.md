@@ -3,7 +3,7 @@
 > **Automate 9:16 cinematic animated Reels (with GSAP motion graphics, kinetic typography, and voiceover sync) using Gemini Spark's Remote Computer — zero local After Effects, Remotion, or Claude Code setup required!**
 
 📺 **Watch the Full Step-by-Step Telugu Tutorial on SVSG Tech:**  
-👉 **[Watch Video on YouTube](PASTE_YOUR_YOUTUBE_VIDEO_LINK_HERE)**
+👉 **[Watch Video on YouTube](https://youtu.be/PgCHNspWxkA)**
 
 ---
 
