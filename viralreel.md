@@ -18,13 +18,8 @@ With **Gemini Spark**:
 
 ---
 
-## 📁 Files in This Repository
+## 📁 Download file from hear
 
-| File | Description |
-| :--- | :--- |
-| `README.md` | Setup guide & copy-paste prompts |
-| `SKILL.md` | Custom Skill instructions for `@telugureels` *(download or copy from this repo)* |
-| `skill-package.zip` | *(Optional)* Complete ZIP package if included |
 
 ---
 
@@ -32,7 +27,7 @@ With **Gemini Spark**:
 
 1. Open **Gemini Spark** (or Gemini with **Tasks & Skills** access) using your Google account.
 2. Click the **`Task`** option at the bottom of the chat bar.
-3. Click **`+`** → upload **`SKILL.md`** from this repo → paste **Prompt 1** below to save your Skill.
+3. Click **`+`** → upload **`Zip file `** from this repo → paste **Prompt 1** below to save your Skill.
 4. Open a **New Chat** → select **`Task`** → upload your **Telugu Voiceover (`.mp3` or `.wav`)** → paste **Prompt 2** below.
 5. *(Optional Daily Automation)* In the same chat, paste **Prompt 3** to schedule automatic daily **8 AM** Reels!
 
