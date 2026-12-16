@@ -66,94 +66,41 @@ Mac: ```nano server.py```
 (leda VS Code lo open chesi paste cheyyi). Ee code motham paste cheyyi:
 
 ```python
-
 import webbrowser
 from urllib.parse import urlparse, quote_plus
-
 from mcp.server.mcpserver import MCPServer
+from mcp.server.transport_security import TransportSecuritySettings
 
-
-# Initialize MCP SDK v2 server
-mcp = MCPServer(
-    name="browser-opener",
-    instructions="Open websites and search YouTube in the local browser.",
-    version="1.0.0"
-)
+mcp = MCPServer("browser-opener")
 
 
 @mcp.tool()
 def open_url(url: str) -> str:
-    """
-    Open any website in the default browser on this computer.
-    Examples: youtube.com, web.whatsapp.com, google.com
-    """
-
+    """Open any website (like youtube.com, web.whatsapp.com) in the default browser on this computer."""
     url = url.strip()
-
-    if not url:
-        return "Error: URL cannot be empty."
-
     if not url.startswith(("http://", "https://")):
         url = "https://" + url
-
-    try:
-        parsed = urlparse(url)
-
-        if (
-            parsed.scheme not in ("http", "https")
-            or not parsed.hostname
-            or parsed.username
-            or parsed.password
-        ):
-            return "Error: Invalid URL."
-
-        if not webbrowser.open(url, new=2):
-            return "Error: Could not open browser."
-
-        return f"Successfully opened: {url}"
-
-    except Exception as e:
-        return f"Error opening website: {e}"
+    if not urlparse(url).netloc:
+        return "Invalid URL"
+    webbrowser.open(url)
+    return f"Opened {url}"
 
 
 @mcp.tool()
 def youtube_search(query: str) -> str:
-    """
-    Search YouTube for a query and open the results in the browser.
-    Examples: Python tutorials, SVSG Tech, AI news
-    """
-
-    query = query.strip()
-
-    if not query:
-        return "Error: Search query cannot be empty."
-
-    url = (
-        "https://www.youtube.com/results?search_query="
-        + quote_plus(query)
-    )
-
-    try:
-        if not webbrowser.open(url, new=2):
-            return "Error: Could not open YouTube."
-
-        return f"Successfully opened YouTube search: {query}"
-
-    except Exception as e:
-        return f"Error searching YouTube: {e}"
+    """Search YouTube for the given text and open the results in the browser."""
+    webbrowser.open("https://www.youtube.com/results?search_query=" + quote_plus(query))
+    return f"Opened YouTube search for {query}"
 
 
 if __name__ == "__main__":
-    print("Starting Browser Opener MCP Server...")
-    print("Transport: Streamable HTTP")
-    print("Endpoint: http://127.0.0.1:8000/mcp")
-
     mcp.run(
         transport="streamable-http",
         host="127.0.0.1",
-        port=8000
+        port=8000,
+        stateless_http=True,
+        transport_security=TransportSecuritySettings(enable_dns_rebinding_protection=False),
     )
-
 ```
 
 Save cheyyi. (Notepad: Ctrl+S | nano: Ctrl+O, Enter, Ctrl+X)
