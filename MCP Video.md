@@ -56,7 +56,14 @@ pip install "mcp[cli]"
 
 ### Step 3: server.py create cheyyi
 
-Windows: `notepad server.py` | Mac: `nano server.py` (leda VS Code lo open chesi paste cheyyi). Ee code motham paste cheyyi:
+Windows: 
+
+```bash
+type nul > server.py && notepad server.py
+```
+Mac: ```nano server.py```
+
+(leda VS Code lo open chesi paste cheyyi). Ee code motham paste cheyyi:
 
 ```python
 import webbrowser
